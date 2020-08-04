@@ -49,3 +49,21 @@
 **Propósito:** Creación de un nuevo curso
 
 **Resumen:** Un profesor, al completar un formulario con los datos básicos del curso, el sistema le permitirá ingresar al panel de administración de su curso.
+
+***
+
+**Casos de uso:** Estudiante solicita ingreso a un curso ** Código:** CU4
+
+**Actor:** Estudiante
+
+**Pre-condición:** El estudiante debe estar autentificado y el curso debe existir
+
+**Final esperado:** A revisar...
+
+**Final fallido:** A revisar...
+
+**Responsable:** ...
+
+**Propósito:** Solicitud de un estudiante a un curso.
+
+**Resumen:** Un estudiante, al registrarse a un curso, el sistema debe registrar su solicitud para su posterior aprobación del profesor.
