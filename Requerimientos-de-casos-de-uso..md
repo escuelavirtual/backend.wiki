@@ -1,3 +1,7 @@
+Tareas a desarrollar, con sus test (preferentemente), y sus endpoint.
+
+---
+
 **Casos de uso:** Estudiante solicita registro **Código:** CU1
 
 **Actor:** Estudiante
