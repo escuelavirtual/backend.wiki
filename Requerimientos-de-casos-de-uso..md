@@ -12,7 +12,7 @@ Tareas a desarrollar, con sus test (preferentemente), y sus endpoint.
 
 **Final fallido:** El estudiante ya existe en la base de datos
 
-**Responsable:** …..
+**Responsable:** @Rafael Moreno @Erick
 
 **Propósito:** Registrar un nuevo estudiante en el sistema.
 
@@ -20,7 +20,7 @@ Tareas a desarrollar, con sus test (preferentemente), y sus endpoint.
 
 ***
 
-**Casos de uso:** Usuario inicia sesión** Codigo:** CU2
+**Casos de uso:** Usuario inicia sesión **Codigo:** CU2
 
 **Actor:** Estudiante, Profesor, Moderador, Administrador
 
@@ -48,7 +48,7 @@ Tareas a desarrollar, con sus test (preferentemente), y sus endpoint.
 
 **Final fallido:** A revisar...
 
-**Responsable:** ...
+**Responsable:** @Lalo @SergioDC
 
 **Propósito:** Creación de un nuevo curso
 
