@@ -48,7 +48,7 @@ Tareas a desarrollar, con sus test (preferentemente), y sus endpoint.
 
 **Final fallido:** A revisar...
 
-**Responsable:** @Lalo @SergioDC
+**Responsable:** @Lalo @SergioDC @Vidal
 
 **Propósito:** Creación de un nuevo curso
 
@@ -66,7 +66,7 @@ Tareas a desarrollar, con sus test (preferentemente), y sus endpoint.
 
 **Final fallido:** A revisar...
 
-**Responsable:** ...
+**Responsable:** @Vidal
 
 **Propósito:** Solicitud de un estudiante a un curso.
 
