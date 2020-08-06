@@ -74,9 +74,9 @@ Tareas a desarrollar, con sus test (preferentemente), y sus endpoint.
 
 ***
 
-**Casos de uso:** Estudiante busca un curso ** Código:** CU5
+**Casos de uso:** Estudiante o profesor busca un curso ** Código:** CU5
 
-**Actor:** Estudiante
+**Actor:** Estudiante, Profesor
 
 **Pre-condición:** El estudiante debe estar autentificado
 
@@ -84,6 +84,6 @@ Tareas a desarrollar, con sus test (preferentemente), y sus endpoint.
 
 **Responsable:** ...
 
-**Propósito:** Un estudiante realiza la busqueda de un curso
+**Propósito:** Listado de cursos solicitado por un estudiante o profesor.
 
-**Resumen:** Un estudiante, al realizar la busqueda de un curso mediante un formulario, el sistema debe listar todos los cursos encontrados. Los cursos marcados como privados no se deben listar.
+**Resumen:** Un estudiante o un profesor, al realizar la busqueda de un curso mediante un formulario, el sistema debe listar todos los cursos encontrados. Los cursos marcados como privados no se deben listar.
