@@ -86,4 +86,4 @@ Tareas a desarrollar, con sus test (preferentemente), y sus endpoint.
 
 **Propósito:** Un estudiante realiza la busqueda de un curso
 
-**Resumen:** Un estudiante, al realizar la busqueda de un curso mediante un formulario, el sistema debe listar todos los cursos encontrados.
+**Resumen:** Un estudiante, al realizar la busqueda de un curso mediante un formulario, el sistema debe listar todos los cursos encontrados. Los cursos marcados como privados no se deben listar.
