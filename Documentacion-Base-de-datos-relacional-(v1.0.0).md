@@ -1,3 +1,6 @@
+## Control de Versiones
+![Tabla_versiones](https://user-images.githubusercontent.com/58009248/89587633-9d152200-d807-11ea-8b06-6f7429da3b41.png)
+
 ## Diagrama Entidad Relación
 ![v1 0](https://user-images.githubusercontent.com/58009248/89479317-1c4b1d00-d758-11ea-97af-5718a301042a.png)
 
