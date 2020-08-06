@@ -1,8 +1,9 @@
 ## Control de Versiones
-![Tabla_versiones](https://user-images.githubusercontent.com/58009248/89587633-9d152200-d807-11ea-8b06-6f7429da3b41.png)
+![controldeversiones](https://user-images.githubusercontent.com/64877172/89589770-e8c9ca80-d80b-11ea-8734-3b20a3e73da1.jpeg)
+
 
 ## Diagrama Entidad Relación
-![v1 0](https://user-images.githubusercontent.com/58009248/89479317-1c4b1d00-d758-11ea-97af-5718a301042a.png)
+![diagramae-r](https://user-images.githubusercontent.com/64877172/89589741-d059b000-d80b-11ea-9623-a4a731ff61d6.jpeg)
 
 
 # Descripción de tablas
@@ -12,7 +13,6 @@
 | USER |id_user |Almacena el código (llave primaria), nombre, apellidos, email  y password del usuario. |
 | PROFESOR |id_profesor |La tabla se encarga de guardar la información del id de un profesor y la valoración que tiene éste(Si es un buen o mal profesor) como referencias.|
 | STUDENT| id_student | Esta tabla sólo se encargará de almacenar los identificadores de los estudiantes.|
-| COURSE_HISTORY | id_course_history | La tabla de COURSE_HISTORY existe para guardar su llave primaria, la llave foránea de un profesor para así saber qué cursos ha impartido a lo largo de su estancia en nuestra aplicación y la llave primaria del tabla COURSE |
 | COURSE | id_course | Se retiene información a cerca de la llave primaria del curso, llave foránea del profesor, título o nombre de la asignatura, una breve descripción del curso, el temario, fecha de inicio, fecha de finalización, requerimientos y si es privado o público el curso.|
 | TOPIC | id_topic | Nos ayuda a preservar información de la llave primaria de éste, la llave foránea del curso a la cual pertenece, y el nombre del tema o sección. |
 | GROUP | id_group | Esta tabla mantendrá datos del grupo; el id primario, la llave foránea del estudiante y la llave foránea del course al que pertenece. | 
