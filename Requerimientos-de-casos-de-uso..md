@@ -71,3 +71,19 @@ Tareas a desarrollar, con sus test (preferentemente), y sus endpoint.
 **Propósito:** Solicitud de un estudiante a un curso.
 
 **Resumen:** Un estudiante, al registrarse a un curso, el sistema debe registrar su solicitud para su posterior aprobación del profesor.
+
+***
+
+**Casos de uso:** Estudiante busca un curso ** Código:** CU5
+
+**Actor:** Estudiante
+
+**Pre-condición:** El estudiante debe estar autentificado
+
+**Final esperado:** El sistema lista resultados de busqueda
+
+**Responsable:** ...
+
+**Propósito:** Un estudiante realiza la busqueda de un curso
+
+**Resumen:** Un estudiante, al realizar la busqueda de un curso mediante un formulario, el sistema debe listar todos los cursos encontrados.
