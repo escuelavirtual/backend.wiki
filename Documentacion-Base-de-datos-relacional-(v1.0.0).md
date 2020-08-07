@@ -1,9 +1,13 @@
 ## Control de Versiones
-![controldeversiones](https://user-images.githubusercontent.com/64877172/89589770-e8c9ca80-d80b-11ea-8734-3b20a3e73da1.jpeg)
 
+| Usuario de Github | Aporte | Descripción | Versión |
+|-|-|-|-|
+|[@Sergio-DC](https://github.com/Sergio-DC), [@lalo1234321](https://github.com/lalo1234321), [@VidalAlvarez](https://github.com/ReynaldoAlvarez)|Diseño del diagrama ER| Se dicutió acerca del diseño de la base de datos relacional | **v1.0.0-040820**|
+| [@lalo1234321](https://github.com/lalo1234321)|Se eliminó la tabla de couse_history| La relación entre el profesor y el curso se puede interpretar de dos formas respecto a las reglas de negocio:                                         1) El profesor puede crear uno o varios cursos.                                 2) El profesor ha impartido uno o varios cursos(implicitamente se entiende que el profesor ya tiene un historial de curso, por lo  tanto, se elimina la entidad intermediaria). | **v1.1.0-060820**|
+|[@Sergio-DC](https://github.com/Sergio-DC), [@lalo1234321](https://github.com/lalo1234321)| Modificaciones importantes  de la base de datos| La primera modificación que se realizó fue el cambio de nombre de la tabla FINAL_GRADE a  GRADE_REPORT, se analizó la relación entre GRADE_REPORT y EXAMINATION y se llegó a la conclusón de que la relación estabaa de más, de ésta forma sólo exisitiría la relación de FINAL_GRADE y STUDENT para poder acceder a todas la evaluaciones que realice y así obtener su boleta.| **v1.2.0-060820**|
 
 ## Diagrama Entidad Relación
-![diagramae-r](https://user-images.githubusercontent.com/64877172/89589741-d059b000-d80b-11ea-9623-a4a731ff61d6.jpeg)
+![Tabla_versiones](https://user-images.githubusercontent.com/58009248/89601257-bd55d880-d829-11ea-9f2a-3c74da3dae77.png)
 
 
 # Descripción de tablas
