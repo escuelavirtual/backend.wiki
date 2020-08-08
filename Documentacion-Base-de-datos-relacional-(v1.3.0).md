@@ -10,7 +10,6 @@ Si vas a hacer una modificación al diagrama ER, llena el formato de control de 
 
 ## Diagrama Entidad Relación
 [Link para editar el diagrama](https://app.lucidchart.com/invitations/accept/4e829d59-8b8f-448f-a828-7677a8c0870e)
-![Tabla_versiones](https://user-images.githubusercontent.com/58009248/89699040-1422e700-d8ea-11ea-848e-7c94f0183eda.png)
 ![Tabla_versiones](https://res.cloudinary.com/vidalalvarez/image/upload/v1596902314/bd/Diagrama-ER_v1.3.0_-_Diagrama_E-R_g6ejzd.png)
 
 
