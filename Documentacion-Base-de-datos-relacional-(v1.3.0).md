@@ -1,12 +1,17 @@
 ## Control de Versiones
 Si vas a hacer una modificación al diagrama ER, llena el formato de control de versiones y modifica los templates correspondientes del diccionario de datos y descripción de tablas que se encuentran abajo, agrega una captura de pantalla del diagrama modificado. **No olvides cambiar al final del nombre de este documento la versión** _e.g Documentacion Base de datos relacional (vx.x.x)_.
+
 | Usuario de Github | Aporte | Descripción | Versión |
 |-|-|-|-|
-|[@Sergio-DC](https://github.com/Sergio-DC), [@lalo1234321](https://github.com/lalo1234321), [@VidalAlvarez](https://github.com/ReynaldoAlvarez)|Diseño del diagrama ER| Se discutió acerca del diseño de la base de datos relacional | **v1.0.0-040820**|
-| [@lalo1234321](https://github.com/lalo1234321)|Se eliminó la tabla de couse_history| La relación entre el profesor y el curso se puede interpretar de dos formas respecto a las reglas de negocio:                                         1) El profesor puede crear uno o varios cursos.                                 2) El profesor ha impartido uno o varios cursos(implicitamente se entiende que el profesor ya tiene un historial de curso, por lo  tanto, se elimina la entidad intermediaria). | **v1.1.0-060820**|
-|[@Sergio-DC](https://github.com/Sergio-DC), [@lalo1234321](https://github.com/lalo1234321)| Modificaciones importantes  de la base de datos| La primera modificación que se realizó fue el cambio de nombre de la tabla FINAL_GRADE a  GRADE_REPORT, se analizó la relación entre GRADE_REPORT y EXAMINATION y se llegó a la conclusón de que la relación estabaa de más, de ésta forma sólo exisitiría la relación de FINAL_GRADE y STUDENT para poder acceder a todas la evaluaciones que realice y así obtener su boleta.| **v1.2.0-060820**|
-|[@Sergio-DC](https://github.com/Sergio-DC),[@lalo1234321](https://github.com/lalo1234321)|Se agregaron  entidades al modelo y cambios importantes en la base de datos|Se eliminó una de las dos relaciones que había entre PROFESOR Y COURSE, se agregaron 4 tablas: ANSWER,QUESTION,MODULE y GROUP_ACTIVITY |v1.3.0-070820|
-|[@VidalAlvarez](https://github.com/ReynaldoAlvarez)|Se agregó la propiedades +codigo | Entidades Modificadas COURSE, GROUP, y STUDENT. Permitirá relacionar las entidades al ingresar al portal |v1.4.0-080820|
+| [@Sergio-DC], [@lalo1234321], [@VidalAlvarez]|Diseño del diagrama ER| Se discutió acerca del diseño de la base de datos relacional | **v1.0.0-040820**|
+| [@lalo1234321]|Se eliminó la tabla de couse_history| La relación entre el profesor y el curso se puede interpretar de dos formas respecto a las reglas de negocio:                                         1) El profesor puede crear uno o varios cursos.                                 2) El profesor ha impartido uno o varios cursos(implicitamente se entiende que el profesor ya tiene un historial de curso, por lo  tanto, se elimina la entidad intermediaria). | **v1.1.0-060820**|
+| [@Sergio-DC], [@lalo1234321]| Modificaciones importantes  de la base de datos| La primera modificación que se realizó fue el cambio de nombre de la tabla FINAL_GRADE a  GRADE_REPORT, se analizó la relación entre GRADE_REPORT y EXAMINATION y se llegó a la conclusón de que la relación estabaa de más, de ésta forma sólo exisitiría la relación de FINAL_GRADE y STUDENT para poder acceder a todas la evaluaciones que realice y así obtener su boleta.| **v1.2.0-060820**|
+| [@Sergio-DC], [@lalo1234321]|Se agregaron  entidades al modelo y cambios importantes en la base de datos|Se eliminó una de las dos relaciones que había entre PROFESOR Y COURSE, se agregaron 4 tablas: ANSWER,QUESTION,MODULE y GROUP_ACTIVITY |v1.3.0-070820|
+|[@VidalAlvarez]|Se agregó la propiedades +codigo | Entidades Modificadas COURSE, GROUP, y STUDENT. Permitirá relacionar las entidades al ingresar al portal |v1.4.0-080820|
+
+[@Sergio-DC]: https://github.com/Sergio-DC
+[@VidalAlvarez]: https://github.com/ReynaldoAlvarez
+[@lalo1234321]: https://github.com/lalo1234321
 
 ## Diagrama Entidad Relación
 [Link para editar el diagrama](https://app.lucidchart.com/invitations/accept/4e829d59-8b8f-448f-a828-7677a8c0870e)
