@@ -1,5 +1,5 @@
 ## Control de Versiones
-Si vas a hacer una modificación al diagrama ER, llena el formato de control de versiones y modifica los templates correspondientes del diccionario de datos y descripción de tablas que se encuentran abajo, **No olvides cambiar al final del nombre de este documento la versión** _e.g Documentacion Base de datos relacional (vx.x.x)_.
+Si vas a hacer una modificación al diagrama ER, llena el formato de control de versiones y modifica los templates correspondientes del diccionario de datos y descripción de tablas que se encuentran abajo, agrega una captura de pantalla del diagrama modificado. **No olvides cambiar al final del nombre de este documento la versión** _e.g Documentacion Base de datos relacional (vx.x.x)_.
 | Usuario de Github | Aporte | Descripción | Versión |
 |-|-|-|-|
 |[@Sergio-DC](https://github.com/Sergio-DC), [@lalo1234321](https://github.com/lalo1234321), [@VidalAlvarez](https://github.com/ReynaldoAlvarez)|Diseño del diagrama ER| Se dicutió acerca del diseño de la base de datos relacional | **v1.0.0-040820**|
