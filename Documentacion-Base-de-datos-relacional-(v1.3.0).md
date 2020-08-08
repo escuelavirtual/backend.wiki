@@ -5,9 +5,10 @@
 |[@Sergio-DC](https://github.com/Sergio-DC), [@lalo1234321](https://github.com/lalo1234321), [@VidalAlvarez](https://github.com/ReynaldoAlvarez)|Diseño del diagrama ER| Se dicutió acerca del diseño de la base de datos relacional | **v1.0.0-040820**|
 | [@lalo1234321](https://github.com/lalo1234321)|Se eliminó la tabla de couse_history| La relación entre el profesor y el curso se puede interpretar de dos formas respecto a las reglas de negocio:                                         1) El profesor puede crear uno o varios cursos.                                 2) El profesor ha impartido uno o varios cursos(implicitamente se entiende que el profesor ya tiene un historial de curso, por lo  tanto, se elimina la entidad intermediaria). | **v1.1.0-060820**|
 |[@Sergio-DC](https://github.com/Sergio-DC), [@lalo1234321](https://github.com/lalo1234321)| Modificaciones importantes  de la base de datos| La primera modificación que se realizó fue el cambio de nombre de la tabla FINAL_GRADE a  GRADE_REPORT, se analizó la relación entre GRADE_REPORT y EXAMINATION y se llegó a la conclusón de que la relación estabaa de más, de ésta forma sólo exisitiría la relación de FINAL_GRADE y STUDENT para poder acceder a todas la evaluaciones que realice y así obtener su boleta.| **v1.2.0-060820**|
+|[@Sergio-DC](https://github.com/Sergio-DC),[@lalo1234321](https://github.com/lalo1234321)|Se agregaron  entidades al modelo y cambios importantes en la base de datos|Se eliminó una de las dos relaciones que había entre PROFESOR Y COURSE, se agregaron 4 tablas: ANSWER,QUESTION,MODULE y GROUP_ACTIVITY |v1.3.0-070820|
 
 ## Diagrama Entidad Relación
-![Tabla_versiones](https://user-images.githubusercontent.com/58009248/89601257-bd55d880-d829-11ea-9f2a-3c74da3dae77.png)
+![Tabla_versiones](https://user-images.githubusercontent.com/58009248/89699040-1422e700-d8ea-11ea-848e-7c94f0183eda.png)
 
 
 # Descripción de tablas
@@ -22,6 +23,10 @@
 | GROUP | id_group | Esta tabla mantendrá datos del grupo; el id primario, la llave foránea del estudiante y la llave foránea del course al que pertenece. | 
 | EXAMINATION | id_examination | Nos ayuda a guardar toda la información referente a las pruebas aplicadas por un profesor; el id de la evaluación, la llave foránea del estudiante, la llave foránea del tema, el tipo de examen que se aplicará, nombre del examen, calificación y  la llave foránea de la calificación final | 
 | FINAL_GRADE | id_final_grade | Esta tabla se encarga de la información de la calificación final de un estudiante, facilita a que persistan los siguientes datos; llave primaria de la calificación final, la llave foránea de la prueba, la llave foránea del estudiante, la calificación final y un campo para determinar si aprobó la materia. |
+|QUESTION|id_question|Esta tabla hace que persista la información de una pregunta que forma ṕarte de un examen, los campos que tiene son su llave primaria, la llave foránea de la realción entre EXAMINATION y la tabla actual, el campo content es el apartado que guarda el contenido de la pregunta y el campo open_answer es donde se quedará guardada la respuesta correcta de la pregunta|
+|ANSWER|NA|La tabla tiene tres campos, la llave foránea generada por la relación entre QUESTION y ANSWER|
+|MODULE|id_module|Esta tabla la función de guardar los modulos o secciones en las cuales se dividirá un curso,tiene su llave primaria, una llave foránea de la tabla COURSE y la descripción de qué se va a tratar la unidad o modulo|
+|GROUP_ACTIVITY|id_group_activity|La tabla almacena la informcaión de las actividades que creará un profesor en un curso, tiene su llave primaria, una llave foránea de la tabla MODULE, campos para el nombre de la actividad, las intrucciones para guiar a los alumnos, la calificación que obtendrá y una sección para las observaciones |
 
 
 ## Diccionario de Datos
