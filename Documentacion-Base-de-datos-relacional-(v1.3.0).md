@@ -1,5 +1,5 @@
 ## Control de Versiones
-
+Si vas a hacer una modificación al diagrama ER, llena el formato de control de versiones y modifica los templates correspondientes del diccionario de datos y descripción de tablas que se encuentran abajo, **No olvides cambiar al final del nombre de este documento la versión** _e.g Documentacion Base de datos relacional (vx.x.x)_.
 | Usuario de Github | Aporte | Descripción | Versión |
 |-|-|-|-|
 |[@Sergio-DC](https://github.com/Sergio-DC), [@lalo1234321](https://github.com/lalo1234321), [@VidalAlvarez](https://github.com/ReynaldoAlvarez)|Diseño del diagrama ER| Se dicutió acerca del diseño de la base de datos relacional | **v1.0.0-040820**|
@@ -8,6 +8,7 @@
 |[@Sergio-DC](https://github.com/Sergio-DC),[@lalo1234321](https://github.com/lalo1234321)|Se agregaron  entidades al modelo y cambios importantes en la base de datos|Se eliminó una de las dos relaciones que había entre PROFESOR Y COURSE, se agregaron 4 tablas: ANSWER,QUESTION,MODULE y GROUP_ACTIVITY |v1.3.0-070820|
 
 ## Diagrama Entidad Relación
+[Link para editar el diagrama](https://app.lucidchart.com/invitations/accept/4e829d59-8b8f-448f-a828-7677a8c0870e)
 ![Tabla_versiones](https://user-images.githubusercontent.com/58009248/89699040-1422e700-d8ea-11ea-848e-7c94f0183eda.png)
 
 
