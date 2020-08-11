@@ -6,9 +6,10 @@
 | [@lalo1234321](https://github.com/lalo1234321)|Se eliminó la tabla de couse_history| La relación entre el profesor y el curso se puede interpretar de dos formas respecto a las reglas de negocio:                                         1) El profesor puede crear uno o varios cursos.                                 2) El profesor ha impartido uno o varios cursos(implicitamente se entiende que el profesor ya tiene un historial de curso, por lo  tanto, se elimina la entidad intermediaria). | **v1.1.0-060820**|
 |[@Sergio-DC](https://github.com/Sergio-DC), [@lalo1234321](https://github.com/lalo1234321)| Modificaciones importantes  de la base de datos| La primera modificación que se realizó fue el cambio de nombre de la tabla FINAL_GRADE a  GRADE_REPORT, se analizó la relación entre GRADE_REPORT y EXAMINATION y se llegó a la conclusón de que la relación estabaa de más, de ésta forma sólo exisitiría la relación de FINAL_GRADE y STUDENT para poder acceder a todas la evaluaciones que realice y así obtener su boleta.| **v1.2.0-060820**|
 |[@Sergio-DC](https://github.com/Sergio-DC),[@lalo1234321](https://github.com/lalo1234321)|Se agregaron  entidades al modelo y cambios importantes en la base de datos|Se eliminó una de las dos relaciones que había entre PROFESOR Y COURSE, se agregaron 4 tablas: ANSWER,QUESTION,MODULE y GROUP_ACTIVITY |v1.3.0-070820|
+|[@lalo1234321](https://github.com/lalo1234321)|Se agregaron campos a la tabla de curso|Se agregó el campo rating con el fin de calificar un curso y el campo de category fue añadido en esta versión para que un usuario pueda buscar un curso según su categoría.|v1.4.0-110820|
 
 ## Diagrama Entidad Relación
-![Tabla_versiones](https://user-images.githubusercontent.com/58009248/89699040-1422e700-d8ea-11ea-848e-7c94f0183eda.png)
+![diagramae-r](https://user-images.githubusercontent.com/64877172/89928769-f0072480-dbcd-11ea-8601-7c9e88052890.jpeg)
 
 
 # Descripción de tablas
