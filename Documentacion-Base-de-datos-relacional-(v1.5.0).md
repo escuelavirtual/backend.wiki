@@ -9,14 +9,15 @@ Si vas a hacer una modificación al diagrama ER, llena el formato de control de 
 |[@Sergio-DC],[@lalo1234321]|Se agregaron  entidades al modelo y cambios importantes en la base de datos|Se eliminó una de las dos relaciones que había entre PROFESOR Y COURSE, se agregaron 4 tablas: ANSWER,QUESTION,MODULE y GROUP_ACTIVITY |v1.3.0-070820|
 |[@VidalAlvarez]|Se agregó la propiedades +codigo | Entidades Modificadas COURSE, GROUP, y STUDENT. Permitirá relacionar las entidades al ingresar al portal |v1.4.0-080820|
 |[@lalo1234321]|Se agregaron campos a la tabla de curso|Se agregó el campo rating con el fin de calificar un curso y el campo de category fue añadido en esta versión para que un usuario pueda buscar un curso según su categoría.|v1.5.0-110820|
-
+|[@lalo1234321],[@fernando3600]|Cambios importantes|Se cambio la clave foranea id_category por category |v1.5.0-150820|
 [@Sergio-DC]: https://github.com/Sergio-DC
 [@VidalAlvarez]: https://github.com/ReynaldoAlvarez
 [@lalo1234321]: https://github.com/lalo1234321
-
+[@fernando3600]:https://github.com/fernando3600
 ## Diagrama Entidad Relación
 [Link para editar el diagrama](https://app.lucidchart.com/invitations/accept/4e829d59-8b8f-448f-a828-7677a8c0870e)
-![diagramae-r](https://user-images.githubusercontent.com/64877172/89928769-f0072480-dbcd-11ea-8601-7c9e88052890.jpeg)
+![Diagrama-ER(v1 3 0) - Diagrama E-R](https://user-images.githubusercontent.com/64877172/90324367-81122e80-df33-11ea-82e8-981f2fee03d3.png)
+
 
 
 # Descripción de tablas
