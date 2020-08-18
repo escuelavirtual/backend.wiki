@@ -10,6 +10,7 @@ Si vas a hacer una modificación al diagrama ER, llena el formato de control de 
 |[@VidalAlvarez]|Se agregó la propiedades +codigo | Entidades Modificadas COURSE, GROUP, y STUDENT. Permitirá relacionar las entidades al ingresar al portal |v1.4.0-080820|
 |[@lalo1234321]|Se agregaron campos a la tabla de curso|Se agregó el campo rating con el fin de calificar un curso y el campo de category fue añadido en esta versión para que un usuario pueda buscar un curso según su categoría.|v1.5.0-110820|
 |[@lalo1234321],[@fernando3600]|Cambios importantes|Se cambio la clave foranea id_category por category |v1.5.0-150820|
+|[@lalo1234321]|Cambios en la tabla STUDENT,modificaciones en todas las tablas y eliminación de tablas|Se renombró el campo id_student por id, además se cambió la propiedad primary foreign key por primary key, y se agregó un campo para el id_user que será la llave foránea de la relación entre user  y student. Las modificaciones que se realizaron en todas la tblas fueron en su campo de llave primaria fueron renombradas de id_nombreDeLaTabla a id, se eliminó la tabla de GROUP y STUDENT pasó a tener un relación de muchos a muchos con COURSE, por lo que se creó una nueva entidad de fungiera como unión de ambas tablas, la tabla tiene por nombre ENROLLMENT|v1.6.0-180820|
 
 [@Sergio-DC]: https://github.com/Sergio-DC
 [@VidalAlvarez]: https://github.com/ReynaldoAlvarez
@@ -19,7 +20,8 @@ Si vas a hacer una modificación al diagrama ER, llena el formato de control de 
 ## Diagrama Entidad Relación
 
 [Link para editar el diagrama](https://app.lucidchart.com/invitations/accept/4e829d59-8b8f-448f-a828-7677a8c0870e)
-![Diagrama-ER(v1 3 0) - Diagrama E-R](https://user-images.githubusercontent.com/64877172/90324367-81122e80-df33-11ea-82e8-981f2fee03d3.png)
+![Diagrama-ER(v1 6 0) - Diagrama E-R](https://user-images.githubusercontent.com/64877172/90570073-a17cfb80-e174-11ea-8bf8-407bd09e90ec.png)
+
 
 # Descripción de tablas
 
