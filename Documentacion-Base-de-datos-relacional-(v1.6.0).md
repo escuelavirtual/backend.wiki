@@ -9,7 +9,7 @@ Si vas a hacer una modificación al diagrama ER, llena el formato de control de 
 |[@Sergio-DC],[@lalo1234321]|Se agregaron  entidades al modelo y cambios importantes en la base de datos|Se eliminó una de las dos relaciones que había entre PROFESOR Y COURSE, se agregaron 4 tablas: ANSWER,QUESTION,MODULE y GROUP_ACTIVITY |v1.3.0-070820|
 |[@VidalAlvarez]|Se agregó la propiedades +codigo | Entidades Modificadas COURSE, GROUP, y STUDENT. Permitirá relacionar las entidades al ingresar al portal |v1.4.0-080820|
 |[@lalo1234321]|Se agregaron campos a la tabla de curso|Se agregó el campo rating con el fin de calificar un curso y el campo de category fue añadido en esta versión para que un usuario pueda buscar un curso según su categoría.|v1.5.0-110820|
-|[@lalo1234321],[@fernando3600]|Cambios importantes|Se cambio la clave foranea id_category por category |v1.5.0-150820|
+|[@lalo1234321],[@fernando3600]|Cambios en la tabla COURSE|Se  renombró el campo de id_category  por category, de la tabla COURSE, éste campo será la relación que se generará con COURSE Y CATEGORY |v1.5.0-150820|
 |[@lalo1234321]|Cambios en la tabla STUDENT,modificaciones en todas las tablas y eliminación de tablas|Se renombró el campo id_student por id, además se cambió la propiedad primary foreign key por primary key, y se agregó un campo para el id_user que será la llave foránea de la relación entre user  y student. Las modificaciones que se realizaron en todas la tblas fueron en su campo de llave primaria fueron renombradas de id_nombreDeLaTabla a id, se eliminó la tabla de GROUP y STUDENT pasó a tener un relación de muchos a muchos con COURSE, por lo que se creó una nueva entidad de fungiera como unión de ambas tablas, la tabla tiene por nombre ENROLLMENT|v1.6.0-180820|
 
 [@Sergio-DC]: https://github.com/Sergio-DC
@@ -27,91 +27,130 @@ Si vas a hacer una modificación al diagrama ER, llena el formato de control de 
 
 | NOMBRE DE TABLA | CLAVE PRIMARIA |  DESCRIPCIÓN |
 |-|-|-|
-| USER |id_user |Almacena el código (llave primaria), nombre, apellidos, email  y password del usuario. |
-| PROFESOR |id_profesor |La tabla se encarga de guardar la información del id de un profesor y la valoración que tiene éste(Si es un buen o mal profesor) como referencias.|
-| STUDENT| id_student | Esta tabla sólo se encargará de almacenar los identificadores de los estudiantes.|
-| COURSE | id_course | Se retiene información a cerca de la llave primaria del curso, llave foránea del profesor, título o nombre de la asignatura, una breve descripción del curso, el temario, fecha de inicio, fecha de finalización, requerimientos y si es privado o público el curso.|
-| TOPIC | id_topic | Nos ayuda a preservar información de la llave primaria de éste, la llave foránea del curso a la cual pertenece, y el nombre del tema o sección. |
-| GROUP | id_group | Esta tabla mantendrá datos del grupo; el id primario, la llave foránea del estudiante y la llave foránea del course al que pertenece. | 
-| EXAMINATION | id_examination | Nos ayuda a guardar toda la información referente a las pruebas aplicadas por un profesor; el id de la evaluación, la llave foránea del estudiante, la llave foránea del tema, el tipo de examen que se aplicará, nombre del examen, calificación y  la llave foránea de la calificación final | 
-| FINAL_GRADE | id_final_grade | Esta tabla se encarga de la información de la calificación final de un estudiante, facilita a que persistan los siguientes datos; llave primaria de la calificación final, la llave foránea de la prueba, la llave foránea del estudiante, la calificación final y un campo para determinar si aprobó la materia. |
-|QUESTION|id_question|Esta tabla hace que persista la información de una pregunta que forma ṕarte de un examen, los campos que tiene son su llave primaria, la llave foránea de la realción entre EXAMINATION y la tabla actual, el campo content es el apartado que guarda el contenido de la pregunta y el campo open_answer es donde se quedará guardada la respuesta correcta de la pregunta|
-|ANSWER|NA|La tabla tiene tres campos, la llave foránea generada por la relación entre QUESTION y ANSWER|
-|MODULE|id_module|Esta tabla la función de guardar los modulos o secciones en las cuales se dividirá un curso,tiene su llave primaria, una llave foránea de la tabla COURSE y la descripción de qué se va a tratar la unidad o modulo|
-|GROUP_ACTIVITY|id_group_activity|La tabla almacena la informcaión de las actividades que creará un profesor en un curso, tiene su llave primaria, una llave foránea de la tabla MODULE, campos para el nombre de la actividad, las intrucciones para guiar a los alumnos, la calificación que obtendrá y una sección para las observaciones |
-
+| USER |id |Almacena el código (llave primaria), nombre, apellidos, email  y password del usuario. |
+| PROFESSOR |id |La tabla se encarga de guardar la información del id de un profesor y la valoración que tiene éste(Si es un buen o mal profesor) como referencias.|
+| STUDENT| id | Esta tabla sólo se encargará de almacenar los identificadores de los estudiantes.|
+| COURSE | id | Se retiene información a cerca de la llave primaria del curso, llave foránea del profesor, título o nombre de la asignatura, una breve descripción del curso, el temario, fecha de inicio, fecha de finalización, requerimientos y si es privado o público el curso.|
+| TOPIC | id | Nos ayuda a preservar información de la llave primaria de éste, la llave foránea del curso a la cual pertenece, y el nombre del tema o sección. |
+| EXAMINATION | id | Nos ayuda a guardar toda la información referente a las pruebas aplicadas por un profesor; el id de la evaluación, la llave foránea del estudiante, la llave foránea del tema, el tipo de examen que se aplicará, nombre del examen, calificación y  la llave foránea de la calificación final | 
+|QUESTION|id|Esta tabla hace que persista la información de una pregunta que forma ṕarte de un examen, los campos que tiene son su llave primaria, la llave foránea de la realción entre EXAMINATION y la tabla actual, el campo content es el apartado que guarda el contenido de la pregunta y el campo open_answer es donde se quedará guardada la respuesta correcta de la pregunta|
+|ANSWER|N/A|La tabla tiene tres campos, la llave foránea generada por la relación entre QUESTION y ANSWER|
+|MODULE|id|Esta tabla la función de guardar los modulos o secciones en las cuales se dividirá un curso,tiene su llave primaria, una llave foránea de la tabla COURSE y la descripción de qué se va a tratar la unidad o modulo|
+|GROUP_ACTIVITY|id|La tabla almacena la informcaión de las actividades que creará un profesor en un curso, tiene su llave primaria, una llave foránea de la tabla MODULE, campos para el nombre de la actividad, las intrucciones para guiar a los alumnos, la calificación que obtendrá y una sección para las observaciones |
+|GRADE_REPORT_PER_COURSE|id|Esta tabla almacenará la boleta del estudiante de un curso, los campos que tiene esta tabla son su llave primaria la llave foránea generada por la relación de esta tabla con STUDENT, el campo final_grade y isApproved, que determinará si el estudiante pasó el curso|
+|ENROLLMENT|N/A|Como la relación entre STUDENT Y CURSES es de muchos aa muchos se require de una tabla intermedia que funga como unión de dichas tablas albergando las claves foránneas de las susodichas|
+|CATEGORY|id|Un curso pertenece a una categoría por lo que es necesario tener una tabla que albergué información de las categorías, los campos que tiene son: su llave primaria, name  y slug que éste último campo se añadió como alternativa ya que no sabemos como el frontend pedirá los cursos, si los pedirá por id o por slug|
 
 ## Diccionario de Datos
 
 ###  USER
 |Clave|Campo|Tipo de Atributo|Es Nulo|Descripción|
 |-|-|-|-|-|
-|P|id_user|Integer|NULL|Almacena el código que identifica a cada usuario|
-
+|P|id|Integer|NULL|Almacena el código que identifica a cada usuario|
+||firstname|Varchar|NOT NULL|Guarda el nombre de un usuario|
+||lastname|Varchar|NOT NULL|Conserva los datos de los apellidos|
+||email|Varchar|NOT NULL|Almacena datos del correeo de un usuario|
+||password|Varchar|NOT NULL|Guardar la contraseña de un usuario|
 ### STUDENT
 |Clave|Campo|Tipo de Atributo|Es Nulo|Descripción|
 |-|-|-|-|-|
-|PFK|id_student|Integer|NULL|Almacena el código que identifica a cada estudiante|
+|P|id|Integer|NULL|Almacena el código que identifica a cada estudiante|
+|F|id_group_activity|Integer|NOT NULL|Guarda la relación con la tabla GROUP_ACTIVITY|
+|F|id_user|Integer|NOT NULL|Guarda la relación con la tabla USER|
+||code|Varchar|NOT NULL|Guarda el código de un estudiante|
 
 ### PROFESSOR
 |Clave|Campo|Tipo de Atributo|Es Nulo|Descripción|
 |-|-|-|-|-|
-|PFK|id_professor|Integer|NULL|Almacena el código que identifica a cada profesor|
+|P|id_professor|Integer|NULL|Almacena el código que identifica a cada profesor|
+|F|id_user|Integer|NOT NULL|Guarda la relación de PROFESSOR con USER|
 ||valuation|Integer|Almacena la valoración que tiene un profesor|
+
 
 ### COURSE
 |Clave|Campo|Tipo de Atributo|Es Nulo|Descripción|
 |-|-|-|-|-|
-|PFK|id_course|Varchar(50)|NOT NULL|Almacena el código que identifica un curso|
-|FK|id_professor|Integer|NOT NULL|Es el profesor que imparte el curso|
+|P|id|Varchar(50)|NOT NULL|Almacena el código que identifica un curso|
+|F|id_professor|Integer|NOT NULL|Es el profesor que imparte el curso|
+|F|category|Integer|NOT NULL|Es la categoría a la que pertenece el curso|
 ||title|Varchar(50)|NOT NULL|Nombre que describa el curso|
 ||description|Varchar(50)|NOT NULL|Almacena una descripción más detallada del curso|
-||syllabus|Varchar(500)|NOT NULL|Almacena el temario del curso|
-||start_date|Date|NULL|Almacena la fecha inicial del curso|
-||end_date|Date|NULL|Almacena la fecha final del curso|
+||startedAt|Date|NULL|Almacena la fecha inicial del curso|
+||finishedAt|Date|NULL|Almacena la fecha final del curso|
 ||requirements|Varvhar(50)|NOT NULL|**Este campo está en proceso de discusión**|
 ||isPrivate|Bool|NOT NULL|Bandera de estado que determina si el curso es privado o público **Este campo está en proceso de discusión**|
+||code|Varchar|NOT NULL|Es el código que se le dará al curso que es privado|
+||rating|Double|NOT NULL|En este apartado se le asigna la valoración del curso|
 
 
-### COURSE_HISTORY
+
+### CATEGORY
 |Clave|Campo|Tipo de Atributo|Es Nulo|Descripción|
 |-|-|-|-|-|
-|P|id_course_history|Integer|NOT NULL|**Este campo debe ser discutido**|
-|FK|id_professor|Integer|NOT NULL|Profesor que impartió el curso|
-||id_course|VARCHAR(50)|NOT NULL|Almacena el código que identifica a cada curso impartido por un profesor
-
+|P|id|Integer|NOT NULL|La lllave primaria de la categoría|
+||name|Varchar|NOT NOLL|Nombre de la categoría|
+||slug|Varchar|NOT NULL|Alternativa de búsqueda para el frontend|
 ### TOPIC
 |Clave|Campo|Tipo de Atributo|Es Nulo|Descripción|
 |-|-|-|-|-|
-|PK|id_topic|Integer|NOT NULL|Almacena el código que identifica un tema o módulo del curso|
-|FK|id_course|VARCHAR(50)|NOT NULL|identificador del curso que determina 
-
+|P|id|Integer|NOT NULL|Almacena el código que identifica un tema o módulo del curso|
+||name_topic|Varchar|NOT NULL|Nombre del tema a estudiar|
+||description|Varchar|NOT NULL|La descripción del tema|
 
 ### EXAMINATION
 |Clave|Campo|Tipo de Atributo|Es Nulo|Descripción|
 |-|-|-|-|-|
-|PK|id_examination|Integer|NOT NULL|falta descripción|
-|FK|id_student|Integer|NOT NULL|falta descripción|
-|FK|id_topic|Integer|NOT NULL|falta descripción|
-||tipo|Varchar(50)|NOT NULL|falta descripción|
-||name|Varchar(50)|NOT NULL|falta descripción|
-||grade|Double|NOT NULL|falta descripción|
-|FK|id_grade|Integer|NOT NULL|falta descripción|
+|P|id|Integer|NOT NULL|Clave primaria|
+|F|id_student|Integer|NOT NULL|Relación con STUDENT|
+|F|id_module|Integer|NOT NULL|Relación con MODULE|
+||type|Varchar(50)|NOT NULL|Es el tipo de examen que se aplicará, opción múltiple o de pregunta abierta|
+||name_examination|Varchar(50)|NOT NULL|Nombre del examen|
+||grade|Double|NOT NULL|La calificaación de un examen|
 
-### Tabla GROUP
+
+### GROUP_ACTIVITY
 |Clave|Campo|Tipo de Atributo|Es Nulo|Descripción|
 |-|-|-|-|-|
-|PK|id_group|Integer|NOT NULL|Almacena el código que identifica a un grupo|
-|FK|id_student|Integer|NOT NULL|Estudiante que esta en el grupo|
-|FK|id_course|Varchar(50)|NOT NULL|Curso que se imparte en el grupo|
-
-### FINAL_GRADE
+|P|id|Integer|NOT NULL|Llave primaria de la tabla|
+|F|id_module|Integer|NOT NULL|Llave foránea de MODULE con ésta|
+||activity_name|Varchar|NOT NULL|Nombre de la actividad|
+||instructions|Varchar|NOT NULL|Instrucciones de la actividad|
+||grade|DOUBLE|NULL|La calificación que se le otorgará a un estudiante|
+||comments|Varchar|NULL|Comentarios acerca de la actividad una vez que es calificada|
+### GRADE_PER_COURSE
 |Clave|Campo|Tipo de Atributo|Es Nulo|Descripción|
 |-|-|-|-|-|
-|PK|id_grade|Integer|NOT NULL|Almacena el código que identifica a una boleta|
-|FK|id_examination|Integer|NOT NULL|test/pruebas presentadas por el alumno para poder realizar el calculo del promedio final|
-|FK|id_student|Integer|NOT NULL|Almacena al estudiante que es dueño de la boleta|
-||final_grade|Double|NOT NULL|Almacena el promedio final de un curso|
-||isApproved|Bool|NOT NULL|Bandera que determina si el alumno aprobó o no un curso|
+|P|id|Integer|NOT NULL|Llave primaria de la boleta|
+|F|id_student|Integer|NOT NULL|Relación de STUDENT con GRADEE_PER_COURSE|
+||final_grade|DOUBLE|NOT NULL|La calificación que obtiene un estudiante al finalizar un curso|
+||isApproved|Bool|NOT NULL|Determina si pasó la materia el estudiante o no|
+
+### MODULE
+|Clave|Campo|Tipo de Atributo|Es Nulo|Descripción|
+|-|-|-|-|-|
+|P|id|Integer|NOT NULL|Llave primaria de MODULE|
+|F|id_course|Varchar|NOT NULL|Relación de COURSE con MODULE|
+||description|Varchar|NOT NULL|La descrripción del modulo o unidad|
+
+### ENROLLMENT
+|Clave|Campo|Tipo de Atributo|Es Nulo|Descripción|
+|-|-|-|-|-|
+|F|id_student|Integer|NOT NULL|Relación entre STUDENT Y ENROLLMENT|
+|F|id_course|Integer|NOT NULL|Relación entre COURSE Y ENROLLMENT|
+
+### QUESTION
+|Clave|Campo|Tipo de Atributo|Es Nulo|Descripción|
+|-|-|-|-|-|
+|P|id|Integer|NOT NULL|Llave primaria de QUESTION|
+|F|id_examination|Integer|NOT NULL|Relación entre EXAMINATION y QUESTION|
+||content|Varchar|NOT NULL|Se guarda el contenido de la pregunta|
+||open_answer|Varchar|NULL|Se guarda el contenido de la pregunta en caso de  que ésta sea de opción múltiple|
+
+### ANSWER
+|Clave|Campo|Tipo de Atributo|Es Nulo|Descripción|
+|-|-|-|-|-|
+|F|id_question|Integer|NOT NULL|Relación entre QUESTION  y ANSWER|
+||content|Varchar|NOT NULL|Contenido de la respuesta|
+||isTrue|Bool|NOT NULL|Determina si es correcta la respuesta o no|
 
 
